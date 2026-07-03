@@ -1,0 +1,667 @@
+@media (max-width: 1170px) {
+  #result, #trimester {
+    color: white;
+  }
+}
+
+@media (max-width: 1170px) {
+  .bigger-label {
+    font-size: 40px;
+    font-weight: bold;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .bigger-label2 {
+    font-size: 18px;
+    font-weight: lighter;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .input-field {
+    height: 40px;
+    padding: 0 5px;
+    margin-right: 10px;
+    border-radius: 5px;
+  }
+}
+
+@media (max-width: 1170px) {
+  body {
+    margin: 0;
+  }
+}
+
+@media (max-width: 1170px) {
+  .container2 {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .bold-text {
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 1170px) {
+  .bold-text2 {
+    font-size: 25px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .form-label2 {
+    font-size: 18px;
+    margin-top: -60px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle-button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle-button:focus {
+    outline: none;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle-button:hover .service-icon, .circle-button:active .service-icon {
+    transform: scale(1.1);
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle-button.active .service-icon {
+    background-color: green;
+    color: white;
+  }
+}
+
+@media (max-width: 1170px) {
+  .input-field {
+    width: 40%;
+    height: 25px;
+    border-radius: 5px;
+    margin-right: 4px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .input-fielddw {
+    width: 14%;
+    height: 25px;
+    margin-right: 3px;
+    margin-left: -4px;
+    border-radius: 5px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .container4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .form-label3 {
+    font-size: 15px;
+    margin-top: -80px;
+    margin-bottom: 0px;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .green-text {
+    color: green;
+  }
+}
+
+@media (max-width: 1170px) {
+  .container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .content-section-heading {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 1170px) {
+  .result-container {
+    margin: 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .result-container h2 {
+    width: 540px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .result-container .label {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 1170px) {
+  button.menu-toggle.no-border {
+    border: none;
+    outline: none;
+  }
+}
+
+@media (max-width: 1170px) {
+  .center-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .center-text10 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin-left: -594px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .center-text8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin-left: 0px !important;
+    margin-top: -177px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .name-PE {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .centered-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 1170px) {
+  .custom-checkbox:checked + .form-check-label {
+    text-decoration: line-through;
+  }
+}
+
+@media (max-width: 1170px) {
+  .custom-marker:before {
+    content: "•";
+    margin-right: 5px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medicamento-item {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medicamento-nome {
+    font-weight: initial;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medicamento-indicacao {
+    color: #888;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medicamentos-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medicamento-column {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1170px) {
+  .column-headerer {
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 30px;
+    margin-bottom: -10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+  }
+}
+
+@media (max-width: 1170px) {
+  .logob {
+    bottom: 0;
+    left: 0;
+  }
+}
+
+@media (max-width: 1170px) {
+  .centered {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle:hover {
+    top: -5px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .subtitle {
+    margin-bottom: 15px;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .subtitle2 {
+    margin-bottom: 15px;
+    margin-left: -8px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .logo-img {
+    margin-left: -150px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .name-PE {
+    margin-left: -150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .titlehome {
+    font-size: 28px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .subtitlehome {
+    font-size: 15px !important;
+  }
+}
+
+/* Media query for smaller screens */
+
+@media (max-width: 1170px) {
+  .masthead {
+    height: 600px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .masthead2 {
+    height: 833px !important;
+    margin-top: -48px !important;
+  }
+}
+
+/* Media query for smaller screens */
+
+@media (max-width: 1170px) {
+  .btn-xl {
+    height: 40px !important;
+    font-size: 28px !important;
+    margin-top: 25px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .datatext {
+    font-size: 15px !important;
+  }
+}
+
+/* Media query for screens with a maximum width of 1770px */
+
+@media (max-width: 1170px) {
+  button {
+    font-size: 14px !important;
+    margin-left: -4px;
+  }
+}
+
+/* Media query for screens with a maximum width of 1170px */
+
+@media (max-width: 1170px) {
+  .input-fielddw::placeholder {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .SemDia {
+    margin-bottom: -4px;
+    font-size: 20px !important;
+    margin-right: -180px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .SemDiaP {
+    margin-bottom: -4px;
+    font-size: 15px !important;
+    margin-right: -180px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .SemDia2 {
+    margin-bottom: -4px;
+    font-size: 20px !important;
+    margin-left: -180px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .SemDiaP2 {
+    margin-bottom: -4px;
+    font-size: 15px !important;
+    margin-left: -180px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .row2 {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 1170px) {
+  .row2 .col-6 {
+    width: 50%;
+  }
+}
+
+@media (max-width: 1170px) {
+  .smaller-circle {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .smaller-icon {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .smaller-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .center-text3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    display: none;
+    margin-top: 30px;
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 1170px) {
+  .custom-btn {
+    margin-top: -69px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .footer2 {
+    margin-top: 1953px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .footer3 {
+    margin-top: 152px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .equipe {
+    font-size: 36px !important;
+    margin-top: 133px !important;
+  }
+}
+
+@media (max-width: 1170px) {
+  .containerperson {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .person {
+    flex-basis: 50%;
+    max-width: 50%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .circle img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 1170px) {
+  .person-name {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .person-function2, .person-function3, .person-function {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .star-light {
+    width: 310px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .DMG {
+    margin-top: -384px !important;
+    margin-bottom: -188PX;
+  }
+}
+
+@media (max-width: 1170px) {
+  .DMGt {
+    margin-top: -372px !important;
+    margin-bottom: 223px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .PE {
+    margin-top: 74px !important;
+    margin-left: 142px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .name-PE {
+    margin-top: 4px;
+    margin-left: -1px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .EX {
+    margin-top: -167px;
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .VC {
+    margin-top: -153px;
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .col-md-4.customtext {
+    margin-left: -70px;
+    margin-bottom: 26px;
+    margin-top: 51px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .col-md-4.customtext2 {
+    margin-left: -2px;
+    margin-bottom: -11px;
+  }
+}
+
+@media (max-width: 1170px) {
+  .medc {
+    margin-left: -941px !important;
+    display: none;
+  }
+}
+
+/* Styles for larger screens */
+
+/* Styles for smaller screens */
+
+@media screen and (max-width: 1170px) {
+  .center-text10 {
+    text-align: center;
+    margin: 0 auto;
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1170px) {
+  .medicamentos-list .medicamento-column {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1170px) {
+  .medicamentos-list .medicamento-item.searched {
+    display: none;
+  }
+}
+
+.search-container {
+}
+
+@media (max-width: 1170px) {
+  .search-container2 {
+    width: 100% !important;
+    margin-left: 0px;
+    margin-top: -24px;
+  }
+}
+
