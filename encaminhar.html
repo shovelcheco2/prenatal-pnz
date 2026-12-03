@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Quando encaminhar?</title>
+    <meta name="description" content="Critérios de encaminhamento do pré-natal de risco habitual para o pré-natal de alto risco (PNAR), organizados por nível de urgência.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Quando encaminhar? — Pré-Natal PNZ">
+    <meta property="og:description" content="Critérios de encaminhamento do pré-natal de risco habitual para o pré-natal de alto risco.">
+    <meta property="og:image" content="https://prenatalpnz.com.br/assets/images/logo.png">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome5-overrides.min.css">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/mobile.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,300italic,400italic,700italic&amp;display=swap">
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+</head>
+
+<body id="page-top">
+<nav class="navbar navbar-expand-md topbar fixed-top" aria-label="Navegação principal">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand topbar-brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Pré-Natal PNZ" width="150" height="50">
+    </a>
+    <div class="d-flex align-items-center order-md-last gap-2">
+      <a class="btn btn-primary topbar-cta" href="index.html#Calculadora-IG">Calcular IG</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#topbar-nav" aria-controls="topbar-nav"
+              aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="topbar-nav">
+      <ul class="navbar-nav ms-auto me-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="tri1.html">1° trimestre</a></li>
+        <li class="nav-item"><a class="nav-link" href="tri2.html">2° trimestre</a></li>
+        <li class="nav-item"><a class="nav-link" href="tri3.html">3° trimestre</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="encaminhar.html">Quando encaminhar?</a></li>
+        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre nós</a></li>
+      </ul>
+    </div>
+  </div>
+</nav><script>
+  function removePunctuationAndAccents(text) {
+    var normalizedText = text
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g, '')
+      .replace(/\s+/g, '');
+
+    return normalizedText;
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var searchInput = document.getElementById('search-input');
+
+    searchInput.addEventListener('input', function () {
+      var searchTerm = removePunctuationAndAccents(searchInput.value.toLowerCase());
+      var cards = document.querySelectorAll('.encaminhar-card');
+
+      cards.forEach(function(card) {
+        var items = card.querySelectorAll('li');
+        var anyVisible = false;
+
+        items.forEach(function(item) {
+          var itemText = removePunctuationAndAccents(item.textContent.toLowerCase());
+          if (itemText.includes(searchTerm)) {
+            item.style.display = '';
+            anyVisible = true;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        card.style.display = anyVisible || searchTerm === '' ? '' : 'none';
+      });
+    });
+  });
+</script>
+
+    <section id="portfolio" class="content-section">
+        <div class="container">
+            <div class="content-section-heading text-center" style="margin-top: 1rem;">
+                <h2 class="mb-3">Quando encaminhar?</h2>
+            </div>
+            <div class="search-container">
+              <span class="search-icon">
+                <i class="fas fa-search"></i>
+              </span>
+              <input type="search" id="search-input" placeholder="Digite o fator de risco..." />
+            </div>
+        </div>
+
+        <div class="container encaminhar-grid">
+
+          <div class="encaminhar-card encaminhar-card--aps">
+            <div class="encaminhar-card-header">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <h3>Pode ser manejado na APS</h3>
+            </div>
+            <ul>
+              <li>Fatores de riscos ocupacionais.</li>
+              <li>Situação familiar/conjugal insegura.</li>
+              <li>Baixa escolaridade.</li>
+              <li>Condições ambientais desfavoráveis.</li>
+              <li>Altura &lt; 1,45m.</li>
+              <li>Baixo peso, sobrepeso ou obesidade.</li>
+              <li>Ganho ponderal inadequado.</li>
+              <li>Infecção urinária.</li>
+              <li>Tuberculose.</li>
+              <li>Fatores relacionados à história reprodutiva anterior (com rastreio e medidas preventivas pertinentes): CIUR, prematuridade, malformações, macrossomia, síndromes hemorrágicas ou hipertensivas, intervalo interpartal &lt;2 ou &gt;5 anos, nuliparidade ou multiparidade, cirurgia uterina anterior, duas ou mais cesarianas anteriores.</li>
+            </ul>
+          </div>
+
+          <div class="encaminhar-card encaminhar-card--apoio">
+            <div class="encaminhar-card-header">
+              <i class="fas fa-user-md" aria-hidden="true"></i>
+              <h3>APS com apoio especializado ou atenção secundária</h3>
+            </div>
+            <ul>
+              <li>Asma brônquica controlada.</li>
+              <li>Idade &lt;15 ou &gt;35 anos.</li>
+              <li>Anemia leve a moderada (Hb 9 a 11 g/dL).</li>
+              <li>Hipo ou hipertireoidismo.</li>
+              <li>Doenças psiquiátricas graves.</li>
+              <li>Usuárias de drogas.</li>
+              <li>HAS sem lesão de órgão-alvo.</li>
+              <li>Diabetes gestacional bem controlado (encaminhar diabetes prévio ou diabetes gestacional sem controle satisfatório com dieta e exercícios).</li>
+              <li>Pré-eclâmpsia.</li>
+              <li>Gestação múltipla.</li>
+              <li>Placenta prévia.</li>
+              <li>Polidramnia ou oligodramnia.</li>
+              <li>Malformação fetal que não necessite de cirurgia imediata (fenda palatina, hidrocefalia, polidactilia, espinha bífida).</li>
+              <li>Má história obstétrica: antecedentes de abortamento espontâneo de repetição (&gt;3), natimorto de causa ignorada, DPP de causa ignorada, pré-eclâmpsia antes de 32 semanas, cerclagem.</li>
+            </ul>
+          </div>
+
+          <div class="encaminhar-card encaminhar-card--especialidade">
+            <div class="encaminhar-card-header">
+              <i class="fas fa-stethoscope" aria-hidden="true"></i>
+              <h3>Obstetrícia ou infectologia</h3>
+            </div>
+            <ul>
+              <li>Hepatite B</li>
+              <li>Hepatite C</li>
+              <li>Portadoras de HIV assintomáticas</li>
+              <li>Toxoplasmose</li>
+            </ul>
+          </div>
+
+          <div class="encaminhar-card encaminhar-card--pnar">
+            <div class="encaminhar-card-header">
+              <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
+              <h3>Pré-Natal de Alto Risco (PNAR) — obrigatório</h3>
+            </div>
+            <ul>
+              <li>HAS com lesão de órgão-alvo - obrigatório anexar ou descrever laudo de especialista e prescrição específica se houver</li>
+              <li>Obesidade acima de 140kg ou IMC ˃ 40.</li>
+              <li>Anemia grave (Hb &lt; 9 g/dL) ou sem resposta ao tratamento.</li>
+              <li>Cardiopatia materna (valvulopatias, arritmias, DAC, ICC) - obrigatório laudo de especialista ou resultado de exame gráfico ou de imagem alterada</li>
+              <li>Nefropatias graves (insuficiência renal crônica - obrigatório anexar laudo de clínica dialítica - pacientes em TRS).</li>
+              <li>Doenças hematológicas (exceto anemia carenciais - obrigatório anexar resultado de hemograma completo).</li>
+              <li>Antecedentes de TVP ou embolia pulmonar - obrigatório anexar laudo e/ou relatório de alta.</li>
+              <li>Doenças autoimunes (LES, outras colagenoses, síndrome antifosfolipídeo - exceto fibromialgia) - obrigatório anexar laudo comprovante de diagnóstico e prescrição específica se houver.</li>
+              <li>Aloimunização - obrigatório anexar resultados de exames laboratoriais.</li>
+              <li>Malformação complexa que necessite de cirurgia nas primeiras 24h de vida (hérnia diafragmática, gastrosquise, onfalocele, mielomeningocele) / Cardiopatia congênita (obrigatório anexar laudo de USG morfológica).</li>
+              <li>Doenças endócrinas (exceto hipotiroidismo e hipertiroidismo) - diabetes apenas com lesão de órgão alvo: obrigatório anexar resultado de exames alterados e/ou laudo de especialista</li>
+              <li>Doença neurológica, incluindo epilepsia (sem ou com diagnóstico em uso de medicamentos) - obrigatório laudo de especialista ou resultado de exame gráfico ou de imagem alterada</li>
+              <li>Transplantadas - obrigatório anexar laudo do procedimento e/ou relatório de alta</li>
+              <li>Doença trofoblástica gestacional (mola hidatiforme) - suspeita clínica ou laudo de imagem ou histopatológico.</li>
+              <li>Doenças malignas (qualquer localização) - obrigatório anexar laudo histo/citológico e/ou imagem suspeita.</li>
+              <li>Pneumopatias (exceto asma controlada) - obrigatório anexar laudo de especialista e prescrição específica se houver.</li>
+              <li>Doença infecto-parasitárias (exceto HIV, sífilis, toxoplasmose) - esquistossomose, leishmaniose, HIV + comorbidades, SIDA</li>
+            </ul>
+          </div>
+
+          <div class="encaminhar-card encaminhar-card--emergencia">
+            <div class="encaminhar-card-header">
+              <i class="fas fa-ambulance" aria-hidden="true"></i>
+              <h3>Emergência imediata — após os primeiros cuidados na ESF</h3>
+            </div>
+            <ul>
+              <li>Hipertensão grave (PAS &gt; 160 e/ou PAD &gt;110mmHg) e todos os outros casos especificados na pág. 33 e 34</li>
+              <li>Crise convulsiva.</li>
+              <li>Eclâmpsia ou sinais premonitórios em gestantes hipertensas (escotomas, cefaleia occipital, epigastralgia ou dor intensa em hipocôndrio direito).</li>
+              <li>Amniorrexe prematura.</li>
+              <li>Hiperêmese com desidratação.</li>
+              <li>Ameaça de trabalho de parto prematuro.</li>
+              <li>Sangramento vaginal volumoso.</li>
+              <li>Infecções graves com repercussão sistêmica.</li>
+              <li>Ausência de percepção de movimentos fetais em 24 horas.</li>
+            </ul>
+          </div>
+
+        </div>
+
+    </section>
+    <footer class="footer2 text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4"><img class="logob" src="assets/images/logo.png" width="249" height="83" alt="logo" loading="lazy" style="margin-bottom: 0px;" /></div>
+                <div class="col-md-4">
+                    <p class="center-text3">Links Úteis</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="center-text3">Sobre nós</p>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <p><span style="color: rgb(111, 139, 164); background-color: rgba(244, 248, 251, 0);">Projeto desenvolvido por internos do curso de Medicina da Universidade Federal do Vale do São Francisco (UNIVASF) para o projeto de intervenção do rodízio de Medicina de Família e Comunidade, sob a orientação do residente.</span></p>
+                </div><div class="col-md-4">
+  <div><a href="https://portais.univasf.edu.br/" target="_blank" rel="noopener">Portal UNIVASF</a></div>
+  <div><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf" target="_blank" rel="noopener">Caderneta da Gestante 2026 (MS)</a></div>
+  <div><a href="https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_saude_mulheres.pdf" target="_blank" rel="noopener">Protocolos da AB: Saúde das Mulheres 2016 (MS)</a></div>
+  <div><a href="https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf" target="_blank" rel="noopener">Manual de Gestação de Alto Risco 2022 (MS)</a></div>
+  <div><a href="https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/calendario-tecnico-nacional-de-vacinacao-gestante" target="_blank" rel="noopener">Calendário de vacinação da gestante 2026 (MS)</a></div>
+  <div><a href="https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_hiv_sifilis_hepatites.2.ed.rev.pdf" target="_blank" rel="noopener">PCDT Transmissão Vertical 2022 (MS)</a></div>
+  <div><a href="https://github.com/shovelcheco2/prenatal-pnz/blob/main/docs/revisao-clinica-2026-12.md" target="_blank" rel="noopener">Todas as referências e a revisão clínica</a></div>
+</div>
+
+                <div class="col-md-4">
+                    <ul class="list-inline mb-5">
+                        <li class="list-inline-item">&nbsp;</li>
+                        <li class="list-inline-item">&nbsp;</li>
+                        <li class="list-inline-item">&nbsp;</li>
+                    </ul><a href="sobre.html" class="btn btn-primary custom-btn">Conheça a equipe!</a>
+
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <p class="text-muted mt-3 mb-0 small">© Arsênio Neto e Vinicius Pacheco · <a href="https://github.com/shovelcheco2/prenatal-pnz#licen%C3%A7a">Código MIT, conteúdo CC BY-NC 4.0</a> | <span id="footer-year"></span></p>
+        </div><a class="js-scroll-trigger scroll-to-top rounded" href="#page-top"><i class="fa fa-angle-up"></i></a>
+    </footer>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/js/topbar.js"></script>
+</body>
+
+</html>
