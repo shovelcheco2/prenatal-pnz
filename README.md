@@ -119,7 +119,7 @@ A reformulação visual e a organização do repositório, em 2026, tiveram apoi
 
 ## Sugestões e correções
 
-Encontrou uma conduta desatualizada ou um erro? Abra uma [issue](https://github.com/shovelcheco2/prenatal-pnz/issues) com a fonte oficial que embasa a correção.
+Encontrou uma conduta desatualizada ou um erro? Abra uma [issue](https://github.com/shovelcheco2/prenatal-pnz/issues) com a fonte oficial que embasa a correção, ou envie um pull request com a alteração proposta.
 
 ## Licença
 
